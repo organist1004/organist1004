@@ -6,15 +6,15 @@ hoping they are useful to others as well.
 
 #### Apps
 
-- **[Malgeul Server (말글 서버)](https://github.com/organist1004/malgeul/tree/main/server)** —
+- **[Malgeul Server (말글 서버)](https://github.com/organist1004/malgeul-server)** —
   The transcription server every Malgeul app talks to. Runs on your
   own Mac — no cloud, no account.
 - **[Malgeul for Android (말글)](https://github.com/organist1004/malgeul)** —
   Dictation transcribed on your own Mac over Tailscale. No cloud.
-- **[Malgeul for iOS (말글)](https://github.com/organist1004/malgeul)** —
+- **[Malgeul for iOS (말글)](https://github.com/organist1004/malgeul-ios)** —
   Dictation for iPhone and iPad, transcribed by your own Malgeul
   server over Tailscale.
-- **[Malgeul for macOS (말글)](https://github.com/organist1004/malgeul)** —
+- **[Malgeul for macOS (말글)](https://github.com/organist1004/malgeul-macos)** —
   Menu bar dictation, transcribed by your own Malgeul server over
   Tailscale.
 - **[Sulhee FolderSync](https://github.com/organist1004/foldersync)** —
